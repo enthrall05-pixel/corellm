@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+models/
+llama.cpp/
+source/
+*.gguf
+*.exe
+*.app
+dist/
+build/
+*.egg-info/
+.DS_Store
